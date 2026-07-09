@@ -1,0 +1,8 @@
+<svg width="800" height="150" viewBox="0 0 800 150" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="150" fill="#FAFAF9"/>
+  <text x="48" y="66" font-family="ui-sans-serif, -apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="34" font-weight="600" letter-spacing="0.5" fill="#16161A">Ahmed Hinedy</text>
+  <line x1="48" y1="90" x2="148" y2="90" stroke="#D9D9D6" stroke-width="1"/>
+  <text x="48" y="118" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="15" fill="#6B6B70">
+    <tspan fill="#3E6187">&#8250; </tspan>frontend engineer — building products, not pages
+  </text>
+</svg>
