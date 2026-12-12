@@ -7,22 +7,18 @@
 <br>
 
 **Now**
-- Shipping production healthcare software
-- React, Next.js, TypeScript
+- Building product interfaces where frontend architecture meets design craft
 - Exploring AI-assisted engineering workflows
 
 **Building**
 
-[commit-insights](https://github.com/hinedy/commit-insights) — a local-first CLI that turns a repo's git history into a single self-contained HTML dashboard. No server, no network calls by default.
+[commit-insights](https://github.com/hinedy/commit-insights): a local-first CLI that turns a repo's git history into a single self-contained HTML dashboard.
 
-```
-npm install -g commit-insights
-commit-insights generate .
-```
+[skills](https://github.com/hinedy/skills): agent skills for Claude Code. The first one, codebase-guardrails, finds the architecture decisions that stop recurring bug classes.
 
 **Focus**
 
-Product engineering · Frontend architecture · Design systems · Accessibility
+Frontend architecture · Design systems · Interaction and motion · Accessibility
 
 **Elsewhere**
 
